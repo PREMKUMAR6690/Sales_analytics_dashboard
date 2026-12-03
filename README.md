@@ -42,7 +42,7 @@ The dashboard provides insights into sales performance, profitability, customer 
 
 ### 5. Interactive Filters
 - Region
-- Segment
+- Date
 - Category
 
 ## 📸 Dashboard Screenshots
